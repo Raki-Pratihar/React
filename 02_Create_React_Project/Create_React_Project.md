@@ -73,3 +73,20 @@ error like red lines
 1. remover import logo
 2. remove import App.css
 3. remove div inside function App()
+
+## Edit Vite React Project
+* **src:** similar like basic react project. It's the source folder. Most of the time you will do work in this folder. 
+1. First of all we delete all the unimportant files and make a clear workflow. 
+2. delete assets
+3. delete App.css
+4. delete index.css 
+5. now there is only two files in the src folder . App.jsx and main.jsx
+
+* **App.jsx inside src:** 
+1. remove {useState}
+2. remove reactLogo 
+3. remove viteLogo
+4. remove ./App.css
+5. remove all staff from return inside function App()
+6. add a H1
+7. npm run dev            
