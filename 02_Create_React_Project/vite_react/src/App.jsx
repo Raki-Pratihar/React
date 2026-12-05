@@ -1,7 +1,8 @@
+import Another from "./Another.jsx"
 
 function App() {
   return (
-    <h1>Starting React with Vite</h1>
+    <Another/>
   );
 }
 
